@@ -59,6 +59,7 @@ voice huihui_ai/llama3.2-abliterate:3b
 ---
 
 ## Changing the Voice
+Pick one: https://piper.ttstool.com/
 
 Voice models are stored in `~/llm/` as `.onnx` and `.onnx.json` pairs.
 
